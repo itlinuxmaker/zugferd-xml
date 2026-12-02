@@ -33,7 +33,7 @@ from pycheval.types import Quantity
 
 """
 zugferd-xml
-Version: 1.6.1
+Version: 1.6.2
 Author: Andreas Günther
 License: GNU General Public License v3.0 or later
 

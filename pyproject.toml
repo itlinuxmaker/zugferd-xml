@@ -1,6 +1,6 @@
 [project]
 name = "zugferd-xml"
-version = "1.6.1"
+version = "1.6.2"
 description = "XML generator for ZUGFeRD invoices"
 requires-python = ">=3.13"
 
@@ -8,4 +8,7 @@ dependencies = [
     "pikepdf",
     "pyyaml",
     "PyCheval",
+    "cryptography >= 50.0.2",
+    "pyhanko >= 0.38.2",
+    "pyqt6 >= 6.12.1",
 ]
